@@ -475,6 +475,8 @@ const ANIMALS = [
   { name: 'Theresa', slug: 'theresa', id: 3800603 },
   { name: 'JTS#1', slug: 'jts1', id: 3920277 },
   { name: 'Anne', slug: 'anne', id: 3921771 },
+  { name: 'Hopper', slug: 'hopper', id: 3922015 },
+  { name: 'Topper', slug: 'topper', id: 3922016 },
 ];
 
 const OUTPUT_FILE = path.join(__dirname, 'trails.json');
