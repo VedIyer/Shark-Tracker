@@ -13032,13 +13032,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -58.90367,
-          36.45757
+          -60.06275,
+          36.4498
         ]
       },
       "properties": {
         "id": 544541,
-        "last_update": "2026-12-09T21:01:36.562073Z",
+        "last_update": "2026-12-10T22:01:45.531133Z",
         "name": "Breton",
         "slug": "breton",
         "category": 8494,
@@ -13053,7 +13053,7 @@
         "length": "13 ft 3 in.",
         "weight": "1,437 lbs",
         "tag_location": "Scatarie Island, Nova Scotia",
-        "last_move_datetime": "2026-12-09T19:30:40.501000Z",
+        "last_move_datetime": "2026-12-10T21:01:06.343000Z",
         "stage_of_life": "Adult",
         "species": "White Shark (Carcharodon carcharias)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/544541/slshmw_09122020_ocearch_novascotia_scatarieisland_0749-copy_seTzp18.jpg",
@@ -14910,7 +14910,7 @@
       },
       "properties": {
         "id": 867210,
-        "last_update": "2026-12-05T06:30:25.038035Z",
+        "last_update": "2026-12-10T20:01:34.879866Z",
         "name": "Bob",
         "slug": "bob",
         "category": 8494,
@@ -14935,7 +14935,7 @@
         },
         "gender": "Male",
         "zping": true,
-        "zping_datetime": "2026-12-05T05:49:26+00:00"
+        "zping_datetime": "2026-12-10T18:32:20.714000+00:00"
       }
     },
     {
@@ -16197,7 +16197,7 @@
       },
       "properties": {
         "id": 1561597,
-        "last_update": "2026-12-07T06:00:27.416172Z",
+        "last_update": "2026-12-11T01:01:58.347265Z",
         "name": "Ocracoke",
         "slug": "ocracoke",
         "category": 8494,
@@ -16222,7 +16222,7 @@
         },
         "gender": "Male",
         "zping": true,
-        "zping_datetime": "2026-12-07T04:41:54.219000+00:00"
+        "zping_datetime": "2026-12-10T23:59:53.163000+00:00"
       }
     },
     {
@@ -16236,7 +16236,7 @@
       },
       "properties": {
         "id": 1561937,
-        "last_update": "2026-12-08T07:00:23.958757Z",
+        "last_update": "2026-12-10T18:30:49.344820Z",
         "name": "Penny",
         "slug": "penny",
         "category": 8494,
@@ -16261,7 +16261,7 @@
         },
         "gender": "Female",
         "zping": true,
-        "zping_datetime": "2026-12-08T06:27:30.050000+00:00"
+        "zping_datetime": "2026-12-10T17:05:33.930000+00:00"
       }
     },
     {
@@ -17166,13 +17166,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.75594,
-          29.08751
+          -85.42774,
+          28.81885
         ]
       },
       "properties": {
         "id": 2789925,
-        "last_update": "2026-12-07T15:30:13.846972Z",
+        "last_update": "2026-12-10T17:30:36.487853Z",
         "name": "Jason",
         "slug": "jason",
         "category": 8494,
@@ -17187,7 +17187,7 @@
         "length": "9 ft. 4 in.",
         "weight": "510 lbs.",
         "tag_location": "Mahone Bay, Nova Scotia",
-        "last_move_datetime": "2026-12-07T14:32:01Z",
+        "last_move_datetime": "2026-12-10T16:49:56Z",
         "stage_of_life": "Sub-Adult",
         "species": "White Shark (Carcharodon carcharias)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/2789925/czwolt-jason-white-shark-v2.jpg",
@@ -17367,7 +17367,7 @@
       },
       "properties": {
         "id": 2812382,
-        "last_update": "2026-12-07T17:00:24.657023Z",
+        "last_update": "2026-12-10T10:01:07.641623Z",
         "name": "Cayo",
         "slug": "cayo",
         "category": 8494,
@@ -17391,8 +17391,8 @@
           "domain": "ce838d3ec.cloudimg.io"
         },
         "gender": "Female",
-        "zping": false,
-        "zping_datetime": "2026-12-07T16:05:13+00:00"
+        "zping": true,
+        "zping_datetime": "2026-12-10T09:15:36+00:00"
       }
     },
     {
@@ -17679,7 +17679,7 @@
       },
       "properties": {
         "id": 2885826,
-        "last_update": "2026-12-09T06:30:22.088287Z",
+        "last_update": "2026-12-10T03:30:52.274359Z",
         "name": "Goodall",
         "slug": "goodall",
         "category": 8494,
@@ -17704,7 +17704,7 @@
         },
         "gender": "Female",
         "zping": true,
-        "zping_datetime": "2026-12-09T06:01:48+00:00"
+        "zping_datetime": "2026-12-10T02:46:06+00:00"
       }
     },
     {
@@ -17790,13 +17790,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.76194,
-          26.24952
+          -84.50808,
+          27.6706
         ]
       },
       "properties": {
         "id": 2886164,
-        "last_update": "2026-12-07T02:30:22.716625Z",
+        "last_update": "2026-12-11T00:01:00.702372Z",
         "name": "Ernst",
         "slug": "ernst",
         "category": 8494,
@@ -17811,7 +17811,7 @@
         "length": "12 ft.",
         "weight": "1,009 lbs.",
         "tag_location": "Mahone Bay, Nova Scotia",
-        "last_move_datetime": "2026-11-26T09:06:25Z",
+        "last_move_datetime": "2026-12-10T22:04:29Z",
         "stage_of_life": "Sub-Adult",
         "species": "White Shark (Carcharodon carcharias)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/2886164/2zguzj-ernst-image-cropped.jpg",
@@ -17820,7 +17820,7 @@
           "domain": "ce838d3ec.cloudimg.io"
         },
         "gender": "Female",
-        "zping": true,
+        "zping": false,
         "zping_datetime": "2026-12-07T02:09:30+00:00"
       }
     },
@@ -17829,13 +17829,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.0238,
-          34.33396
+          -78.00683,
+          33.00475
         ]
       },
       "properties": {
         "id": 2886165,
-        "last_update": "2026-12-09T05:00:23.800176Z",
+        "last_update": "2026-12-11T01:02:00.127213Z",
         "name": "Cross",
         "slug": "cross",
         "category": 8494,
@@ -17850,7 +17850,7 @@
         "length": "9 ft. 1 in.",
         "weight": "377",
         "tag_location": "Mahone Bay, Nova Scotia",
-        "last_move_datetime": "2026-12-02T16:13:18Z",
+        "last_move_datetime": "2026-12-11T00:21:07Z",
         "stage_of_life": "Juvenile",
         "species": "White Shark (Carcharodon carcharias)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/2886165/ib7utn-cross-image-cropped-jpg.jpg",
@@ -17859,8 +17859,8 @@
           "domain": "ce838d3ec.cloudimg.io"
         },
         "gender": "Male",
-        "zping": true,
-        "zping_datetime": "2026-12-09T04:31:10+00:00"
+        "zping": false,
+        "zping_datetime": "2026-12-11T00:16:51+00:00"
       }
     },
     {
@@ -17946,13 +17946,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.7339,
-          21.39298
+          -86.73295,
+          21.39128
         ]
       },
       "properties": {
         "id": 3470603,
-        "last_update": "2026-12-09T14:02:43.593197Z",
+        "last_update": "2026-12-10T21:02:01.829670Z",
         "name": "Toño",
         "slug": "tono",
         "category": 8494,
@@ -17967,7 +17967,7 @@
         "length": "9 ft. 4 in.",
         "weight": "265 lbs.",
         "tag_location": "East of Isla Mujeres",
-        "last_move_datetime": "2026-12-09T13:16:06.857000Z",
+        "last_move_datetime": "2026-12-10T20:17:34.930000Z",
         "stage_of_life": "Adult",
         "species": "Tiger Shark (Galeocerdo cuvier)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3470603/2ojbyj-tt4-pics-slightly-edited.png",
@@ -17985,13 +17985,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.32421,
-          35.35616
+          -75.02748,
+          35.58845
         ]
       },
       "properties": {
         "id": 3551617,
-        "last_update": "2026-12-09T19:01:18.130409Z",
+        "last_update": "2026-12-10T19:01:21.967625Z",
         "name": "Tupelo",
         "slug": "tupelo",
         "category": 8496,
@@ -18006,7 +18006,7 @@
         "length": "4 ft. 11 in.",
         "weight": "630 lbs.",
         "tag_location": "Jupiter Beach, Florida, USA",
-        "last_move_datetime": "2026-12-09T17:28:04.769000Z",
+        "last_move_datetime": "2026-12-10T18:09:01.416000Z",
         "stage_of_life": "Adult",
         "species": "Leatherback Sea Turtle (Dermochelys coriacea)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3551617/yrofva-tupelo.jpeg",
@@ -18016,7 +18016,7 @@
         },
         "gender": "Female",
         "zping": false,
-        "zping_datetime": "2026-12-09T17:28:04.769000+00:00"
+        "zping_datetime": "2026-12-10T16:49:48.910000+00:00"
       }
     },
     {
@@ -18024,13 +18024,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.65381,
-          33.88566
+          -67.75655,
+          33.36106
         ]
       },
       "properties": {
         "id": 3552504,
-        "last_update": "2026-12-09T20:01:47.015646Z",
+        "last_update": "2026-12-10T17:01:51.229333Z",
         "name": "Tallulah",
         "slug": "tallulah",
         "category": 8496,
@@ -18045,7 +18045,7 @@
         "length": "5 ft. 3 in.",
         "weight": "990 lbs.",
         "tag_location": "Juno Beach, Florida, USA",
-        "last_move_datetime": "2026-12-09T18:46:29.782000Z",
+        "last_move_datetime": "2026-12-10T16:01:07.555000Z",
         "stage_of_life": "Adult",
         "species": "Leatherback Sea Turtle (Dermochelys coriacea)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3552504/lh2khp-tallulah.jpeg",
@@ -18055,7 +18055,7 @@
         },
         "gender": "Female",
         "zping": false,
-        "zping_datetime": "2026-12-09T16:20:45.765000+00:00"
+        "zping_datetime": "2026-12-10T14:34:08.539000+00:00"
       }
     },
     {
@@ -18063,13 +18063,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.59827,
-          32.08471
+          -80.61299,
+          32.06742
         ]
       },
       "properties": {
         "id": 3552505,
-        "last_update": "2026-12-09T23:01:11.474667Z",
+        "last_update": "2026-12-10T22:01:45.705528Z",
         "name": "Priscilla",
         "slug": "priscilla",
         "category": 8496,
@@ -18084,7 +18084,7 @@
         "length": "5 ft. 7 in.",
         "weight": "840 lbs.",
         "tag_location": "Juno Beach, Florida, USA",
-        "last_move_datetime": "2026-12-09T21:13:12.101000Z",
+        "last_move_datetime": "2026-12-10T21:03:46.523000Z",
         "stage_of_life": "Adult",
         "species": "Leatherback Sea Turtle (Dermochelys coriacea)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3552505/6od6lv-priscilla-cropped.jpeg",
@@ -18094,7 +18094,7 @@
         },
         "gender": "Female",
         "zping": false,
-        "zping_datetime": "2026-12-09T21:13:12.101000+00:00"
+        "zping_datetime": "2026-12-10T18:35:39.034000+00:00"
       }
     },
     {
@@ -18141,13 +18141,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.94719,
-          24.69011
+          -80.94642,
+          24.69002
         ]
       },
       "properties": {
         "id": 3665775,
-        "last_update": "2026-12-09T22:01:30.708970Z",
+        "last_update": "2026-12-11T02:01:41.007295Z",
         "name": "Pesto",
         "slug": "pesto",
         "category": 8496,
@@ -18162,7 +18162,7 @@
         "length": "3 ft. 10 in.",
         "weight": null,
         "tag_location": "Juno Beach, Florida, USA",
-        "last_move_datetime": "2026-12-09T19:21:46.642000Z",
+        "last_move_datetime": "2026-12-11T00:27:23.975000Z",
         "stage_of_life": "Adult",
         "species": "Green Sea Turtle (Chelonia mydas)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3665775/gbev9c-pesto-edited-for-tracker.jpeg",
@@ -18171,8 +18171,8 @@
           "domain": "ce838d3ec.cloudimg.io"
         },
         "gender": "Female",
-        "zping": false,
-        "zping_datetime": "2026-12-09T17:29:57.129000+00:00"
+        "zping": true,
+        "zping_datetime": "2026-12-11T01:10:14.009000+00:00"
       }
     },
     {
@@ -18381,7 +18381,7 @@
       },
       "properties": {
         "id": 3921771,
-        "last_update": "2026-12-09T23:01:11.751775Z",
+        "last_update": "2026-12-10T23:01:54.942491Z",
         "name": "Anne",
         "slug": "anne",
         "category": 8494,
@@ -18394,7 +18394,7 @@
         },
         "custom_marker": null,
         "length": "8 ft. 10 in.",
-        "weight": "281 lbs.",
+        "weight": "227 lbs.",
         "tag_location": "Off Atlantic Beach, North Carolina",
         "last_move_datetime": "2026-12-04T03:18:58.328000Z",
         "stage_of_life": "Adult",
@@ -18406,7 +18406,7 @@
         },
         "gender": "Female",
         "zping": true,
-        "zping_datetime": "2026-12-09T21:36:04.658000+00:00"
+        "zping_datetime": "2026-12-10T04:24:08.713000+00:00"
       }
     },
     {
@@ -18414,13 +18414,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.31738,
-          34.70426
+          -76.16078,
+          34.82561
         ]
       },
       "properties": {
         "id": 3922015,
-        "last_update": "2026-12-06T20:30:17.289620Z",
+        "last_update": "2026-12-11T01:02:00.850888Z",
         "name": "Hopper",
         "slug": "hopper",
         "category": 8494,
@@ -18435,7 +18435,7 @@
         "length": "7 ft. 1 in.",
         "weight": "203 lbs.",
         "tag_location": "Near Topsail, North Carolina",
-        "last_move_datetime": "2026-12-06T18:49:08Z",
+        "last_move_datetime": "2026-12-11T00:48:46Z",
         "stage_of_life": "Juvenile",
         "species": "White Shark (Carcharodon carcharias)",
         "image": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3922015/otqw03-white-shark-hopper-pic1-underwater.jpg",
@@ -18445,7 +18445,7 @@
         },
         "gender": "Male",
         "zping": false,
-        "zping_datetime": "2026-12-05T02:45:08+00:00"
+        "zping_datetime": "2026-12-10T08:48:08+00:00"
       }
     },
     {
@@ -18459,7 +18459,7 @@
       },
       "properties": {
         "id": 3922016,
-        "last_update": "2026-12-09T13:01:45.559089Z",
+        "last_update": "2026-12-10T15:30:58.046439Z",
         "name": "Topper",
         "slug": "topper",
         "category": 8494,
@@ -18483,8 +18483,8 @@
           "domain": "ce838d3ec.cloudimg.io"
         },
         "gender": "Male",
-        "zping": false,
-        "zping_datetime": ""
+        "zping": true,
+        "zping_datetime": "2026-12-10T15:03:47+00:00"
       }
     },
     {
@@ -18498,7 +18498,7 @@
       },
       "properties": {
         "id": 3922394,
-        "last_update": "2026-12-09T16:01:31.298572Z",
+        "last_update": "2026-12-10T18:30:48.321099Z",
         "name": "Magnus",
         "slug": "magnus",
         "category": 8494,
@@ -18523,7 +18523,7 @@
         },
         "gender": "Male",
         "zping": true,
-        "zping_datetime": "2026-12-09T15:24:20+00:00"
+        "zping_datetime": "2026-12-10T17:25:54+00:00"
       }
     }
   ]
